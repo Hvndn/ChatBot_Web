@@ -1,0 +1,2 @@
+model_checkpoint_path: "C:/xampp1/htdocs/ChatBot_Web-main/Bot/model.tflearn"
+all_model_checkpoint_paths: "C:/xampp1/htdocs/ChatBot_Web-main/Bot/model.tflearn"
